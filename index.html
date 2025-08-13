@@ -1,51 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- displays site properly based on user's device -->
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Notifications page</title>
+		<link
+			rel="icon"
+			type="image/png"
+			sizes="32x32"
+			href="./assets/images/favicon-32x32.png"
+		/>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+		<title>Frontend Mentor | Notifications page</title>
 
-  Notifications 3
+		<style>
+			.attribution {
+				font-size: 11px;
+				text-align: center;
+			}
+			.attribution a {
+				color: hsl(228, 45%, 44%);
+			}
+		</style>
 
-  Mark all as read
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<main>
+			<article class="notification-container">
+				<header>
+					<div class="notifications-header-details">
+						<h1>Notifications</h1>
+						<span id="notiCount">3</span>
+					</div>
 
-  Mark Webber reacted to your recent post My first tournament today!
-  1m ago
+					<button id="read">Mark all as read</button>
+				</header>
 
-  Angela Gray followed you
-  5m ago
+				<div class="notifications-card-body">
+					<div class="new-notifications">
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-mark-webber.webp"
+								alt="Profile Picture of Mark Webber"
+							/>
 
-  Jacob Thompson has joined your group Chess Club
-  1 day ago
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Mark Webber</span
+									>
+									&nbsp;reacted to your recent post
+									<span class="notification-action"
+										>&nbsp;My first tournament today!</span
+									>
+								</h2>
 
-  Rizky Hasanuddin sent you a private message
-  5 days ago
-  Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and 
-  I'm already having lots of fun and improving my game.
+								<p>1m ago</p>
+							</div>
+						</div>
 
-  Kimberly Smith commented on your picture
-  1 week ago
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-angela-gray.webp"
+								alt="Profile Picture of Angela Gray"
+							/>
 
-  Nathan Peterson reacted to your recent post 5 end-game strategies to increase your win rate
-  2 weeks ago
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Angela Gray</span
+									>
+									&nbsp;followed you
+								</h2>
 
-  Anna Kim left the group Chess Club
-  2 weeks ago
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+								<p>5m ago</p>
+							</div>
+						</div>
+
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-jacob-thompson.webp"
+								alt="Profile Picture of Jacob Thompson"
+							/>
+
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Jacob Thompson</span
+									>
+									&nbsp;has joined your group
+									<span class="notification-group"
+										>&nbsp;Chess Club</span
+									>
+								</h2>
+
+								<p>1 day ago</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="private-message">
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-rizky-hasanuddin.webp"
+								alt="Profile Picture of Rizky Hasanuddin"
+							/>
+
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Rizky Hasanuddin</span
+									>
+									&nbsp;sent you a private message
+								</h2>
+
+								<p>5 day ago</p>
+							</div>
+						</div>
+
+						<div class="message-container">
+							<div class="message-card">
+								<h3>
+									Hello, thanks for setting up the Chess Club.
+									I've been a member for a few weeks now and
+									I'm already having lots of fun and improving
+									my game.
+								</h3>
+							</div>
+						</div>
+					</div>
+
+					<div class="read-notifications">
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-kimberly-smith.webp"
+								alt="Profile Picture of Kimberly Smith"
+							/>
+
+							<div class="notification-text">
+								<div class="text-image-group">
+									<div class="text-group">
+										<h2>
+											<span class="notification-name"
+												>Kimberly Smith</span
+											>
+											&nbsp;commented on your picture
+										</h2>
+										<p>1 week ago</p>
+									</div>
+
+									<img
+										src="assets/images/image-chess.webp"
+										alt="Chess Group Picture"
+									/>
+								</div>
+							</div>
+						</div>
+
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-nathan-peterson.webp"
+								alt="Profile Picture of Nathan Peterson"
+							/>
+
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Nathan Peterson</span
+									>
+									&nbsp;reacted to your recent post
+									<span class="notification-action"
+										>&nbsp;5 end-game strategies to increase
+										your win rate</span
+									>
+								</h2>
+
+								<p>2 weeks ago</p>
+							</div>
+						</div>
+
+						<div class="notification-card">
+							<img
+								src="assets/images/avatar-anna-kim.webp"
+								alt="Profile Picture of Anna Kim"
+							/>
+
+							<div class="notification-text">
+								<h2>
+									<span class="notification-name"
+										>Anna Kim</span
+									>
+									&nbsp;left the group
+									<span class="notification-group"
+										>&nbsp;Chess Club</span
+									>
+								</h2>
+
+								<p>2 weeks ago</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</article>
+		</main>
+
+		<footer>
+			<div class="attribution">
+				Challenge by
+				<a
+					href="https://www.frontendmentor.io?ref=challenge"
+					target="_blank"
+					>Frontend Mentor</a
+				>. Coded by
+				<a href="https://www.frontendmentor.io/profile/kvncodes"
+					>@kvncodes</a
+				>.
+			</div>
+		</footer>
+
+		<script src="app.js"></script>
+	</body>
 </html>
