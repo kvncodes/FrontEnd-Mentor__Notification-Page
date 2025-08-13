@@ -182,9 +182,6 @@ header button:focus-visible {
 	height: 40px;
 }
 
-.notifications-card-body .notification-card .notification-text {
-}
-
 .notification-text h2 {
 	font-size: 0.9375rem;
 	font-weight: 600;

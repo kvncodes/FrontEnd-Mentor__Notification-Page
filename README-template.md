@@ -35,7 +35,7 @@ Users should be able to:
 
 ### Links
 
--   Solution URL: [Solution URL](https://your-solution-url.com)
+-   Solution URL: [Solution URL](https://www.frontendmentor.io/solutions/notifications-page-qvVjI4hELy)
 -   Live Site URL: [Live site URL](https://frontend-mentor-noti-page.netlify.app/)
 
 ## My process
